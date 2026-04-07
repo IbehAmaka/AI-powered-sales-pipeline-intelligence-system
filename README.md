@@ -59,11 +59,19 @@ PIPELINE HEALTH
 The business has delivered solid closed 
 revenue demonstrating execution capability...
 
-## Portfolio Context
-This project is part of a 4-project data 
-analytics portfolio targeting the German 
-job market, specifically roles at Deutsche 
-Bank, N26, Trade Republic, and Zalando.
+## Screenshots
+
+### Weekly Email — KPI Cards
+![Email KPI Cards](screenshots/email_kpi_cards.png)
+
+### Weekly Email — AI Narrative
+![Email Narrative](screenshots/email_narrative.png)
+
+### Weekly Email — AI Narrative
+![Email Narrative](screenshots/email_recommendation.png)
+
+### Power BI — AI Insights Page
+![Power BI AI Insights](screenshots/powerbi_ai_insights.png)
 
 Built by: Amaka Ibeh
 GitHub: github.com/IbehAmaka
