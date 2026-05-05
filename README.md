@@ -74,4 +74,7 @@ revenue demonstrating execution capability...
 ![Power BI AI Insights](screenshots/powerbi_ai_insights.png)
 
 Built by: Amaka Ibeh
-GitHub: github.com/IbehAmaka
+**Part of:** [Data Analytics Portfolio](https://github.com/IbehAmaka) by Amaka Ibeh  
+**This system powers the AI Insights page of:**  
+→ [Power BI Global B2B Sales Pipeline Dashboard](https://github.com/IbehAmaka/powerbi-sales-pipeline)  
+**Other projects:** [Starbucks Climate Risk](https://github.com/IbehAmaka/starbucks-climate-risk-analysis) · [German Banking SQL](https://github.com/IbehAmaka/german-banking-sql-analysis)
